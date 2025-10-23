@@ -1,0 +1,14 @@
+[package]
+name = "telebot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenv = "0.15"
+log = "0.4"
+pretty_env_logger = "0.5"
+teloxide = { version = "0.17", features = ["macros"] }
+tokio = { version =  "1.8", features = ["full"] }
+img2pdf = { git = "https://github.com/pstwh/img2pdf" }
+
+
